@@ -1,0 +1,120 @@
+﻿排名,国际编码,中文名称,英文名称,金牌数,银牌数,铜牌数,奖牌总数
+1,CHN,中国,China,103,40,35,178
+2,JPN,日本,Japan,21,29,43,93
+3,KOR,韩国,Rep. Korea,17,18,23,58
+4,ITA,意大利,Italy,17,18,21,56
+5,POL,波兰,Poland,15,16,12,43
+6,TUR,土耳其,Turkiye,11,12,12,35
+7,IND,印度,India,11,5,10,26
+8,TPE,中华台北,Chinese Taipei,10,17,19,46
+9,LTU,立陶宛,Lithuania,6,4,2,12
+10,FRA,法国,France,5,8,10,23
+11,IRI,伊朗,IR Iran,5,6,12,23
+12,GER,德国,Germany,4,8,12,24
+13,UKR,乌克兰,Ukraine,4,4,3,11
+14,CZE,捷克,Czech Republic,4,3,5,12
+15,INA,印度尼西亚,Indonesia,4,3,0,7
+16,HKG,中国香港,"Hong Kong,China",4,1,7,12
+17,HUN,匈牙利,Hungary,3,8,6,17
+18,POR,葡萄牙,Portugal,3,4,0,7
+19,RSA,南非,South Africa,2,11,7,20
+20,KAZ,哈萨克斯坦,Kazakhstan,2,7,11,20
+21,THA,泰国,Thailand,2,4,6,12
+22,NED,荷兰,Netherlands,2,3,4,9
+23,SUI,瑞士,Switzerland,2,1,4,7
+24,USA,美国,USA,1,9,13,23
+25,MAC,中国澳门,"Macau,China",1,3,3,7
+26,SVK,斯洛伐克,Slovakia,1,2,0,3
+27,MAS,马来西亚,Malaysia,1,1,5,7
+28,AUS,澳大利亚,Australia,1,1,4,6
+=29,JAM,牙买加,Jamaica,1,1,0,2
+=29,LUX,卢森堡,Luxembourg,1,1,0,2
+=29,UGA,乌干达,Uganda,1,1,0,2
+32,FIN,芬兰,Finland,1,0,3,4
+=33,AUT,奥地利,Austria,1,0,1,2
+=33,BUL,保加利亚,Bulgaria,1,0,1,2
+35,GHA,加纳,Ghana,1,0,0,1
+36,UZB,乌兹别克斯坦,Uzbekistan,0,8,6,14
+37,BRA,巴西,Brazil,0,7,6,13
+38,AZE,阿塞拜疆,Azerbaijan,0,3,6,9
+39,ALG,阿尔及利亚,Algeria,0,1,3,4
+=40,CYP,塞浦路斯,Cyprus,0,1,2,3
+=40,ROU,罗马尼亚,Romania,0,1,2,3
+42,MDA,摩尔多瓦,Rep. Moldova ,0,1,1,2
+=43,BRU,文莱,Brunei Darussalam,0,1,0,1
+=43,SGP,新加坡,Singapore,0,1,0,1
+=45,GEO,格鲁吉亚,Georgia,0,0,4,4
+=45,MGL,蒙古,Mongolia,0,0,4,4
+47,VIE,越南,Vietnam,0,0,3,3
+=48,ARM,亚美尼亚,Armenia,0,0,2,2
+=48,ESP,西班牙,Spain,0,0,2,2
+=50,BEL,比利时,Belgium,0,0,1,1
+=50,CRO,克罗地亚,Croatia,0,0,1,1
+=50,KGZ,吉尔吉斯斯坦,Kyrgyzstan,0,0,1,1
+=50,TKM,土库曼斯坦,Turkmenistan,0,0,1,1
+-,ALB,阿尔巴尼亚,Albania,0,0,0,0
+-,ANG,安哥拉,Angola,0,0,0,0
+-,ARG,阿根廷,Argentina,0,0,0,0
+-,BAN,孟加拉国,Bangladesh,0,0,0,0
+-,BAR,巴巴多斯,Barbados,0,0,0,0
+-,BDI,布隆迪,Burundi,0,0,0,0
+-,BOT,博茨瓦纳,Botswana,0,0,0,0
+-,BUR,布基纳法索,Burkina Faso,0,0,0,0
+-,CAM,柬埔寨,Cambodia,0,0,0,0
+-,CGO,刚果（布）,Congo,0,0,0,0
+-,COL,哥伦比亚,Colombia,0,0,0,0
+-,COM,科摩罗,Comoros,0,0,0,0
+-,CPV,佛得角,Cape Verde,0,0,0,0
+-,CRC,哥斯达黎加,Costa Rica,0,0,0,0
+-,DEN,丹麦,Denmark,0,0,0,0
+-,DOM,多米尼加,Dominican Republic,0,0,0,0
+-,ECU,厄瓜多尔,Ecuador,0,0,0,0
+-,EST,爱沙尼亚,Estonia,0,0,0,0
+-,ETH,埃塞俄比亚,Ethiopia,0,0,0,0
+-,FIJ,斐济,Fiji,0,0,0,0
+-,GAM,冈比亚,Gambia,0,0,0,0
+-,GEQ,赤道几内亚,Equatorial Guinea,0,0,0,0
+-,GRE,希腊,Greece,0,0,0,0
+-,GUA,危地马拉,Guatemala,0,0,0,0
+-,GUY,圭亚那,Guyana,0,0,0,0
+-,HAI,海地,Haiti,0,0,0,0
+-,HON,洪都拉斯,Honduras,0,0,0,0
+-,IRQ,伊拉克,Iraq,0,0,0,0
+-,ISR,以色列,Israel,0,0,0,0
+-,KEN,肯尼亚,Kenya,0,0,0,0
+-,KSA,沙特,Saudi Arabia ,0,0,0,0
+-,KUW,科威特,Kuwait,0,0,0,0
+-,LAT,拉脱维亚,Latvia,0,0,0,0
+-,LBA,利比亚,Libya,0,0,0,0
+-,LBN,黎巴嫩,Lebanon,0,0,0,0
+-,LIE,列支敦士登,Liechtenstein,0,0,0,0
+-,MAD,马达加斯加,Madagascar,0,0,0,0
+-,MAR,摩洛哥,Morocco,0,0,0,0
+-,MLI,马里,Mali,0,0,0,0
+-,MOZ,莫桑比克,Mozambique,0,0,0,0
+-,NEP,尼泊尔,Nepal,0,0,0,0
+-,NGR,尼日利亚,Nigeria,0,0,0,0
+-,NMI,北马里亚纳群岛,N. Mariana Islands,0,0,0,0
+-,NOR,挪威,Norway,0,0,0,0
+-,OMA,阿曼,Oman,0,0,0,0
+-,PAK,巴基斯坦,Pakistan,0,0,0,0
+-,PAN,巴拿马,Panama,0,0,0,0
+-,PER,秘鲁,Peru,0,0,0,0
+-,PHI,菲律宾,Philippines,0,0,0,0
+-,PLE,巴勒斯坦,Palestine,0,0,0,0
+-,QAT,卡塔尔,Qatar,0,0,0,0
+-,RWA,卢旺达,Rwanda,0,0,0,0
+-,SEN,塞内加尔,Senegal,0,0,0,0
+-,SLE,塞拉利昂,Sierra Leone,0,0,0,0
+-,SLO,斯洛文尼亚,Slovenia,0,0,0,0
+-,SOM,索马里,Somalia,0,0,0,0
+-,SRI,斯里兰卡,Sri Lanka,0,0,0,0
+-,STP,圣多美和普林西比,S. Tome & Principe,0,0,0,0
+-,SWE,瑞典,Sweden,0,0,0,0
+-,SYR,叙利亚,Syria,0,0,0,0
+-,TAN,坦桑尼亚,Tanzania,0,0,0,0
+-,TJK,塔吉克斯坦,Tajikistan,0,0,0,0
+-,UAE,阿联酋,Emirates,0,0,0,0
+-,URU,乌拉圭,Uruguay,0,0,0,0
+-,ZAM,赞比亚,Zambia,0,0,0,0
+-,ZIM,津巴布韦,Zimbabwe,0,0,0,0
